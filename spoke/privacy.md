@@ -56,10 +56,10 @@ We may update this policy occasionally. We will notify you of significant change
 
 For privacy questions or concerns:
 
-**Email**: support@dotsystems.se
+**Email**: hello@stackpine.app
 
-**Developer**: Dot Systems
+**Developer**: Stackpine
 
 ---
 
-*This app is developed by Dot Systems.*
+*This app is developed by Stackpine.*

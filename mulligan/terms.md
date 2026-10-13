@@ -58,7 +58,7 @@ THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, E
 
 ## 6. Limitation of Liability
 
-To the maximum extent permitted by law, Dot Systems shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use or inability to use the App.
+To the maximum extent permitted by law, Stackpine shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use or inability to use the App.
 
 ---
 
@@ -76,7 +76,7 @@ We reserve the right to modify or discontinue the App at any time, with or witho
 
 ## 9. Intellectual Property
 
-The App and its original content, features, and functionality are owned by Dot Systems and are protected by international copyright, trademark, and other intellectual property laws.
+The App and its original content, features, and functionality are owned by Stackpine and are protected by international copyright, trademark, and other intellectual property laws.
 
 ---
 
@@ -96,8 +96,8 @@ We may update these Terms of Service from time to time. Changes will be reflecte
 
 For questions regarding these Terms of Service, contact:
 
-**Developer:** Dot Systems
-**Email:** support@dotsystems.se
+**Developer:** Stackpine
+**Email:** hello@stackpine.app
 
 ---
 

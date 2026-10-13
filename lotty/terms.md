@@ -29,5 +29,5 @@ All data is stored locally on your device.
 ## Contact
 
 For questions about these terms:
-- Developer: Dot Systems
-- Email: dot.systems@proton.me
+- Developer: Stackpine
+- Email: hello@stackpine.app

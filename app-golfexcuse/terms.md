@@ -64,5 +64,5 @@ We may update these terms from time to time. The latest version will always be a
 
 For questions about these terms:
 
-**Email:** support@dotsystems.se
-**Developer:** Dot Systems
+**Email:** hello@stackpine.app
+**Developer:** Stackpine

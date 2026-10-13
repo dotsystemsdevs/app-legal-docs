@@ -34,7 +34,7 @@ To the maximum extent permitted by law:
 
 ## Intellectual Property
 
-Slothy and its content are owned by Dot Systems. You may not copy, modify, or distribute app content. The Slothy name and logo are trademarks of Dot Systems.
+Slothy and its content are owned by Stackpine. You may not copy, modify, or distribute app content. The Slothy name and logo are trademarks of Stackpine.
 
 ## Changes
 
@@ -46,9 +46,9 @@ These terms are governed by the laws of Sweden.
 
 ## Contact
 
-**Email**: support@dotsystems.se  
-**Developer**: Dot Systems
+**Email**: hello@stackpine.app  
+**Developer**: Stackpine
 
 ---
 
-*This app is developed by Dot Systems.*
+*This app is developed by Stackpine.*

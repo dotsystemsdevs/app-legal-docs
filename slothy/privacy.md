@@ -72,7 +72,7 @@ Two identifiers leave the device: the analytics installation ID described above,
 Slothy keeps your tasks on your device only, so deleting them is immediate and entirely in your hands:
 
 - **Your tasks, statistics and settings**: open Slothy and go to Settings → Reset app, or uninstall Slothy. Both remove everything from the device straight away. There is no copy on any server, so nothing is left behind and no retention period applies.
-- **Anonymous usage statistics**: turn them off at any time in Settings → Anonymous usage stats. Nothing further is sent, including the installation ID. Data already collected carries no name, email or hardware identifier, so we cannot work out who you are from it. To ask us to delete the events tied to your installation ID, email dot.systems@proton.me and we will handle the request within 30 days.
+- **Anonymous usage statistics**: turn them off at any time in Settings → Anonymous usage stats. Nothing further is sent, including the installation ID. Data already collected carries no name, email or hardware identifier, so we cannot work out who you are from it. To ask us to delete the events tied to your installation ID, email hello@stackpine.app and we will handle the request within 30 days.
 - **Purchases**: your purchase is held by Apple or Google against your store account, not by us. Deleting it is done through the store, and removing it would also remove your access to what you paid for.
 
 ## Your Rights
@@ -91,9 +91,9 @@ We may update this policy occasionally. The "Last updated" date at the top will 
 
 ## Contact
 
-**Email**: dot.systems@proton.me
-**Developer**: Dot Systems
+**Email**: hello@stackpine.app
+**Developer**: Stackpine
 
 ---
 
-*This app is developed by Dot Systems.*
+*This app is developed by Stackpine.*

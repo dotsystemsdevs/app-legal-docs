@@ -30,5 +30,5 @@ Lotty does not knowingly collect any data from children. As the app does not col
 
 If you have any questions about this Privacy Policy, you can contact:
 
-- Developer: Dot Systems
-- Email: dot.systems@proton.me
+- Developer: Stackpine
+- Email: hello@stackpine.app

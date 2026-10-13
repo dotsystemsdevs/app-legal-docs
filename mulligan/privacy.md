@@ -112,8 +112,8 @@ We may update this Privacy Policy periodically. Changes will be reflected in the
 
 For questions regarding this Privacy Policy, contact:
 
-**Developer:** Dot Systems
-**Email:** support@dotsystems.se
+**Developer:** Stackpine
+**Email:** hello@stackpine.app
 
 ---
 

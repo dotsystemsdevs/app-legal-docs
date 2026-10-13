@@ -37,9 +37,9 @@ You agree to:
 
 ## Intellectual Property
 
-- Spoke and its content are owned by Dot Systems
+- Spoke and its content are owned by Stackpine
 - You may not copy, modify, or distribute app content
-- The Spoke name and logo are trademarks of Dot Systems
+- The Spoke name and logo are trademarks of Stackpine
 
 ## Limitation of Liability
 
@@ -73,10 +73,10 @@ These terms are governed by the laws of Sweden.
 
 For questions about these terms:
 
-**Email**: support@dotsystems.se
+**Email**: hello@stackpine.app
 
-**Developer**: Dot Systems
+**Developer**: Stackpine
 
 ---
 
-*This app is developed by Dot Systems.*
+*This app is developed by Stackpine.*

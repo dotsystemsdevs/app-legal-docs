@@ -75,5 +75,5 @@ If we change how the app handles data, this page is updated and the "Last update
 
 For privacy questions or to request deletion of your anonymous data:
 
-**Email:** support@dotsystems.se
-**Developer:** Dot Systems
+**Email:** hello@stackpine.app
+**Developer:** Stackpine
