@@ -2,7 +2,7 @@
 
 **Slothy – Today & Tomorrow Tasks**
 
-*Last updated: September 8, 2026*
+*Last updated: November 3, 2026*
 
 ## Overview
 
@@ -21,7 +21,7 @@ We never have access to your task content or personal information.
 
 ## Anonymous Analytics
 
-We use **Aptabase**, a privacy-first analytics service, to understand how the app is used in aggregate. This helps us improve Slothy.
+We use **PostHog**, an analytics service hosted in the European Union, to understand how the app is used in aggregate. This helps us improve Slothy.
 
 **What is tracked:**
 
@@ -35,18 +35,18 @@ We use **Aptabase**, a privacy-first analytics service, to understand how the ap
 **What is NOT tracked:**
 
 - No personal data (name, email, phone, etc.)
-- No IP addresses (Aptabase does not store IP addresses)
+- No IP addresses (PostHog is set to discard them)
 - No hardware identifiers such as Android ID, IMEI, MAC address or advertising ID
 - No task titles or content
 
-Analytics data carries no name, email or hardware identifier, so we cannot work out who you are from it. Aptabase is GDPR-compliant, hosts data in the European Union, and does not require cookie consent. You can turn analytics off at any time in Settings → Anonymous usage stats. When it is off nothing is sent, including the installation ID. Learn more at [aptabase.com](https://aptabase.com).
+Analytics data carries no name, email or hardware identifier, so we cannot work out who you are from it. PostHog is GDPR-compliant, hosts data in the European Union, keeps no identifier of its own on your device, and records no sessions. You can turn analytics off at any time in Settings → Anonymous usage stats. When it is off nothing is sent, including the installation ID. Learn more at [posthog.com](https://posthog.com).
 
 ## Where Your Data Is Stored
 
 - Task data is stored **only on your device** (local storage / AsyncStorage)
 - We do not have access to your tasks or settings
 - Uninstalling the app removes all local data from your device
-- Anonymous analytics data is stored by Aptabase on servers in the European Union
+- Anonymous analytics data is stored by PostHog on servers in the European Union
 
 ## Notifications
 
@@ -57,7 +57,7 @@ Analytics data carries no name, email or hardware identifier, so we cannot work 
 
 ## Third Parties
 
-- **Aptabase** (analytics) — privacy-first, EU-hosted, no personal data collected. [Privacy policy](https://aptabase.com/legal/privacy)
+- **PostHog** (analytics) — EU-hosted, anonymous usage events only, IP addresses discarded, no recordings. [Privacy policy](https://posthog.com/privacy)
 - **RevenueCat** (purchases) — manages your purchase and subscription status. Slothy has no sign-up, so RevenueCat assigns an anonymous app user ID to the install and receives your purchase history and basic device information. It never receives your tasks. [Privacy policy](https://www.revenuecat.com/privacy)
 - **Apple App Store / Google Play** — process the payment itself. We never see your payment details
 - We do not use advertising SDKs
