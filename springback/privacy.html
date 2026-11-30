@@ -33,80 +33,88 @@
 <body>
     <h1>Privacy Policy</h1>
     <p><strong>Springback &ndash; Habit Tracker</strong></p>
-    <p class="subtitle">Last updated: September 22, 2026</p>
+    <p class="subtitle">Last updated: November 26, 2026 &middot; applies from version 1.1</p>
 
     <h2>Overview</h2>
-    <p>Springback (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the app&rdquo;) is a habit tracker with no account and no sign-up. This policy explains what stays on your phone and the little that leaves it.</p>
+    <p>Springback (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the app&rdquo;) is a habit tracker with no account and no sign-up. Your habits and history stay on your phone. This policy explains what stays on your phone and the small amount of anonymous information that leaves it.</p>
 
     <h2>Information We Collect</h2>
-    <p><strong>We do not collect personal data.</strong> There is no sign-up, no email and no login.</p>
+    <p><strong>We do not ask for your name, email, phone number or any login.</strong> There is no account.</p>
     <p>Everything you enter stays on your device:</p>
     <ul>
-        <li><strong>Habits</strong>: names, icons, colours, schedules, the Full and Minimum versions, reminder times</li>
-        <li><strong>History</strong>: which days you logged, at which level, and any notes you write on a day</li>
-        <li><strong>Settings</strong>: appearance, colours, reminders, bounce window and similar preferences</li>
+        <li><strong>Habits</strong>: names, icons, colours, types (check off, count, timer, quit), schedules and weekly goals, reminder times</li>
+        <li><strong>History</strong>: which days you logged, at which level, any notes you write on a day, and your logs (for example mood or energy on a colour scale)</li>
+        <li><strong>Settings</strong>: appearance, themes, reminders, bounce window and similar preferences</li>
     </ul>
     <p>We never have access to your habits, your history or your notes.</p>
 
     <h2>Anonymous Usage Statistics</h2>
-    <p>We use <strong>PostHog</strong>, hosted in the European Union, to count how the app is used in aggregate. This tells us whether people get through the first habit, whether they come back, and whether the upgrade screen appears at a sensible moment.</p>
-    <p><strong>What is sent:</strong></p>
+    <p>We use <strong>PostHog</strong>, hosted in the European Union, to count how the app is used in aggregate. This tells us whether people get through the first habit, whether they come back, whether the upgrade screen appears at a sensible moment and whether something breaks.</p>
+    <p><strong>An install ID.</strong> Since version 1.1 the app creates one random identifier (a UUID) the first time it runs and keeps it in the app&rsquo;s own storage on your phone. It is sent with every usage event so we can count unique installs and how many come back. It is not your name, your email, your Apple ID, your advertising identifier or a hardware identifier, and it is not linked to any account. It is removed when you uninstall the app, and a new random one is created if you use Settings &rarr; Reset all data.</p>
+    <p><strong>What is sent with the events:</strong></p>
     <ul>
+        <li>The install ID, the app version, and the week the app was first opened (an ISO week such as 2026-W48, never a date)</li>
+        <li>Your phone&rsquo;s region setting as a country code, and your time zone as a name such as &ldquo;Europe/Stockholm&rdquo;. Neither is a location from GPS, but together they indicate a region</li>
+        <li>Device model and iOS version, which the analytics library attaches by itself (for example &ldquo;iPhone15,2&rdquo; and &ldquo;18.1&rdquo;)</li>
+        <li>The number of active habits you have</li>
         <li>App opened, and one &ldquo;active today&rdquo; event per day (with whether it is the first of that week)</li>
-        <li>Onboarding finished</li>
-        <li>A habit was created (the number of habits and whether it was marked as already going, never the name)</li>
-        <li>A day was checked off (Full or Minimum, whether it was the first ever, whether it followed a miss and whether the streak survived)</li>
-        <li>The upgrade screen was shown (and from where in the app), and a purchase was made (the plan and whether it started a trial, never the price you paid)</li>
-        <li>The rating prompt was requested, and a backup was exported</li>
-        <li>With each event: the app version, the week the app was first opened (an ISO week such as 2026-W39, never a date), your phone&rsquo;s region setting (a country code, never a location) and the number of active habits</li>
+        <li>Onboarding: that it started, each step you reached, that it finished, whether you skipped the story, and your answers to two multiple-choice questions: what usually breaks your habits, and &ldquo;How did you find us?&rdquo; (fixed choices, no free text). Also which of the suggested starter habits you picked (a fixed name from our list), the missed-days setting you chose, and whether you accepted a reminder</li>
+        <li>A habit was created (its type: check off, count or timer, never its name); a log was created or filled in, and a log opened (the kind of template, never its name or what you entered)</li>
+        <li>A day was checked off (once or several times a day, whether it was your first ever, whether it followed a miss and whether the streak survived), and how many days were missed and how long the streak was when one was saved</li>
+        <li>The upgrade screen was shown and from where in the app, a purchase was started, completed or failed (the plan and whether it has a trial, with the name of the error type when it failed, never the price)</li>
+        <li>That the rating prompt was requested, a backup was exported, a share screen was opened or the share sheet was shown (habit, all or log, and which background), a timer was started, a reminder was opened or its Done button used (and which kind), smart reminders were switched on or off, an achievement was unlocked (a fixed id such as &ldquo;checkins-100&rdquo;)</li>
+        <li>Errors: when the app hits an error or crashes in a screen, we send where it happened (for example &ldquo;render&rdquo; or &ldquo;checkin_save&rdquo;), the error type name (for example &ldquo;TypeError&rdquo;) and whether it was fatal. We do not send the error message, because a message can contain text you typed</li>
     </ul>
     <p><strong>What is NOT sent:</strong></p>
     <ul>
-        <li>No habit names, notes or anything you type</li>
-        <li>No stored identifier. The analytics library keeps its id in memory for one launch only and never writes it to your phone, so two launches cannot be linked to the same person</li>
-        <li>No IP address (discarded on receipt), no precise location, no hardware or advertising identifiers</li>
+        <li>No habit names, notes, log entries, photos or anything you type</li>
+        <li>No IP address stored (the analytics service is set to discard it and geolocation is switched off), no precise location, no advertising identifier, no contacts</li>
         <li>No screen recording and no automatic tracking of taps or screens</li>
+        <li>No person profile: the install ID is not connected to a profile with any personal details</li>
     </ul>
-    <p>You can turn usage statistics off at any time in Settings &rarr; Anonymous usage stats. When it is off nothing is sent. Because no identifier is stored, there is nothing on your phone to delete. Learn more at <a href="https://posthog.com/privacy">posthog.com/privacy</a>.</p>
+    <p><strong>Turn it off.</strong> Usage statistics are on by default and you can switch them off at any time in Settings &rarr; Data &rarr; Anonymous usage stats. When it is off, nothing is sent from that moment. Your install ID stays on your phone but is not used. Learn more at <a href="https://posthog.com/privacy">posthog.com/privacy</a>.</p>
 
     <h2>Where Your Data Is Stored</h2>
     <ul>
-        <li>Your data is stored <strong>only on your device</strong>, in a local database inside the app</li>
-        <li>The home screen widget reads a copy of today&rsquo;s habits from a storage area shared with the widget, also on your device</li>
-        <li>Uninstalling the app removes all of it</li>
-        <li>If you export a backup, a file is created and handed to the share sheet. Where it goes (Files, iCloud Drive, email) is your choice, and we never receive it</li>
+        <li>Your habits, logs, history and notes are stored <strong>only on your device</strong>, in a local database inside the app</li>
+        <li>Home-screen widgets read a copy of today&rsquo;s habits from a storage area shared with the widget, also on your device</li>
+        <li>The app saves an automatic backup file on your device. Uninstalling the app removes it together with everything else. Like other files in an app, it can be part of your iPhone&rsquo;s own device backup, which you control in iOS settings</li>
+        <li>If you export a backup, a file is created and handed to the share sheet. If you import a backup, you pick the file yourself. Where an export goes (Files, iCloud Drive, email) is your choice, and we never receive it</li>
         <li>Anonymous usage statistics are stored by PostHog on servers in the European Union</li>
     </ul>
 
+    <h2>Photos</h2>
+    <p>If you add a photo to a share card, you choose it in the iOS photo picker. The app only receives the one photo you pick, does not ask for access to your photo library, and keeps it on your device. The photo is never uploaded to us; it leaves your phone only if you share the finished card yourself.</p>
+
     <h2>Notifications</h2>
     <ul>
-        <li>Reminders are <strong>local notifications</strong>, scheduled entirely on your device</li>
+        <li>Reminders are <strong>local notifications</strong>, scheduled entirely on your device. Smart reminders learn your usual check-in time from your history on the device; the learning happens on the phone and nothing about it is sent to us</li>
         <li>They are opt-in: iOS asks you first, and you can turn them off in the app or in iOS Settings</li>
         <li>No push notification token is sent to us or anyone else</li>
     </ul>
 
     <h2>Third Parties</h2>
     <ul>
-        <li><strong>RevenueCat</strong> (purchases) &mdash; manages Springback Pro and its free trial. Because there is no sign-up, RevenueCat assigns an anonymous app user ID to the install and receives your purchase history and basic device information. It never receives your habits or notes. <a href="https://www.revenuecat.com/privacy">Privacy policy</a></li>
-        <li><strong>Apple App Store</strong> &mdash; processes the payment itself. We never see your payment details</li>
-        <li><strong>PostHog</strong> (usage statistics) &mdash; EU-hosted, anonymous, no stored identifier, can be switched off in Settings. <a href="https://posthog.com/privacy">Privacy policy</a></li>
-        <li>We do not use advertising SDKs</li>
+        <li><strong>RevenueCat</strong> (purchases) : manages Springback Pro and its free trial. Because there is no sign-up, RevenueCat assigns an anonymous app user ID to the install and receives your purchase history (which plan, whether a trial) and basic device and app information such as device model, OS version and country. It never receives your habits or notes. <a href="https://www.revenuecat.com/privacy">Privacy policy</a></li>
+        <li><strong>Apple App Store</strong> : processes the payment itself. We never see your payment details</li>
+        <li><strong>PostHog</strong> (usage statistics) : EU-hosted, tied only to the random install ID, can be switched off in Settings. <a href="https://posthog.com/privacy">Privacy policy</a></li>
+        <li>We do not use advertising SDKs and we do not track you across other companies&rsquo; apps and websites</li>
         <li>We do not sell or share your data</li>
     </ul>
 
     <h2>Identifiers</h2>
-    <p>One identifier leaves the device: the anonymous app user ID RevenueCat assigns to the install so a purchase can be recognised. It is not tied to your name, email or hardware. Usage statistics carry no stored identifier at all.</p>
+    <p>Two identifiers leave the device, and neither is tied to your name, email or hardware: the random install ID used for usage statistics (described above), and the anonymous app user ID RevenueCat assigns to the install so a purchase can be recognised.</p>
 
     <h2 id="data-deletion">Data Deletion</h2>
     <ul>
-        <li><strong>Your habits, history, notes and settings:</strong> open Springback and go to Settings &rarr; Reset all data, or uninstall the app. Both remove everything from the device straight away. There is no copy on any server, so nothing is left behind.</li>
+        <li><strong>Your habits, logs, history, notes and settings:</strong> open Springback and go to Settings &rarr; Data &rarr; Reset all data, or uninstall the app. Both remove everything from the device straight away. There is no copy on any server.</li>
         <li><strong>Backups you exported:</strong> they are files you control; delete them wherever you saved them.</li>
-        <li><strong>Anonymous usage statistics:</strong> turn them off in Settings. Data already collected carries no identifier, so it cannot be traced to you or to your phone.</li>
+        <li><strong>Anonymous usage statistics:</strong> turn them off in Settings. Events already sent are tied only to a random install ID that we cannot link to you. If you want the events for your install deleted, email us from the device with the install ID; because the ID is not shown in the app today, we can only find your events if you can read it to us, so in practice already-sent events stay as anonymous counts.</li>
         <li><strong>Purchases:</strong> held by Apple against your Apple ID, not by us. Removing them is done through Apple and would also remove what you paid for.</li>
     </ul>
 
     <h2>Children&rsquo;s Privacy</h2>
-    <p>Springback is not directed at children under 13. We do not knowingly collect data from anyone.</p>
+    <p>Springback is not directed at children under 13. We do not knowingly collect personal data from anyone.</p>
 
     <h2>Changes to This Policy</h2>
     <p>If what the app sends ever changes, this page will say exactly what, before the app version that does it is released. The &ldquo;Last updated&rdquo; date at the top will change.</p>
