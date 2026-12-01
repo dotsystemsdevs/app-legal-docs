@@ -2,7 +2,7 @@
 
 **Slothy – Today & Tomorrow Tasks**
 
-*Last updated: November 3, 2026*
+*Last updated: December 1, 2026*
 
 ## Overview
 
@@ -27,15 +27,22 @@ We use **PostHog**, an analytics service hosted in the European Union, to unders
 
 - App opened
 - Device language
+- Approximate country and region, worked out from the connection when an event arrives. The IP address itself is not stored
 - Onboarding started and completed
 - Task created, completed, moved, or deleted (event only, no task content)
 - Reminder enabled or disabled
+- Taps on 22 named buttons, sent as a fixed button name plus the name of the screen it was on (for example "today_add" on "today"). No button label and no text you typed is ever sent
+- Screen views, sent as a fixed screen name (for example "settings") each time you open a screen
+- Errors, sent as a fixed place token for where the app caught it, the error's class name and a code of one to three digits. Never the error message and never a stack trace, since a message could contain a task title
+- App version, build number and platform (iOS or Android), and a flag that marks the developer's own test phones
 - An **installation ID**: sixteen random bytes generated on first run and stored on your device. It is not derived from your hardware or from anything about you, and it is deleted when you uninstall the app. Without it we cannot tell whether the same phone came back the next day, which is the only way to know whether the app is worth keeping.
 
 **What is NOT tracked:**
 
 - No personal data (name, email, phone, etc.)
 - No IP addresses (PostHog is set to discard them)
+- No location: PostHog's IP-based location lookup is switched off
+- No screen recordings and no session recording. Taps and screens are sent only for the named buttons and fixed screen names listed above, never captured automatically
 - No hardware identifiers such as Android ID, IMEI, MAC address or advertising ID
 - No task titles or content
 

@@ -31,7 +31,7 @@
 <body>
     <h1>Privacy Policy</h1>
     <p><strong>Slothy &ndash; Today &amp; Tomorrow Tasks</strong></p>
-    <p class="subtitle">Last updated: November 3, 2026</p>
+    <p class="subtitle">Last updated: December 1, 2026</p>
 
     <h2>Overview</h2>
     <p>Slothy (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the app&rdquo;) is committed to protecting your privacy. This policy explains how we handle your information.</p>
@@ -56,6 +56,10 @@
         <li>Onboarding started and completed</li>
         <li>Task created, completed, moved, or deleted (event only &mdash; no task content)</li>
         <li>Reminder enabled or disabled</li>
+        <li>Taps on 22 named buttons, sent as a fixed button name plus the name of the screen it was on (for example &ldquo;today_add&rdquo; on &ldquo;today&rdquo;). No button label and no text you typed is ever sent</li>
+        <li>Screen views, sent as a fixed screen name (for example &ldquo;settings&rdquo;) each time you open a screen</li>
+        <li>Errors, sent as a fixed place token for where the app caught it, the error&rsquo;s class name and a code of one to three digits. Never the error message and never a stack trace, since a message could contain a task title</li>
+        <li>App version, build number and platform (iOS or Android), and a flag that marks the developer&rsquo;s own test phones</li>
         <li>An <strong>installation ID</strong>: sixteen random bytes generated on first run and stored on your device. It is not derived from your hardware or from anything about you, and it is deleted when you uninstall the app. Without it we cannot tell whether the same phone came back the next day, which is the only way to know whether the app is worth keeping.</li>
     </ul>
 
@@ -64,7 +68,7 @@
         <li>No personal data (name, email, phone, etc.)</li>
         <li>No IP addresses (PostHog is set to discard them)</li>
         <li>No location: PostHog&rsquo;s IP-based location lookup is switched off</li>
-        <li>No screen recordings and no automatic capture of taps or screens</li>
+        <li>No screen recordings and no session recording. Taps and screens are sent only for the named buttons and fixed screen names listed above, never captured automatically</li>
         <li>No hardware identifiers such as Android ID, IMEI, MAC address or advertising ID</li>
         <li>No task titles or content</li>
     </ul>
